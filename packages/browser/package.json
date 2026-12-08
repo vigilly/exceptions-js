@@ -1,6 +1,6 @@
 {
   "name": "@vigilly/browser",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Vigilly exceptions client for browsers — a branded, Sentry-compatible wrapper around @sentry/browser.",
   "license": "MIT",
   "keywords": [
