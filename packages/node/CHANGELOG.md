@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/vigilly/exceptions-js/compare/node-v0.2.0...node-v0.3.0) (2026-12-08)
+
+
+### Features
+
+* stamp service.name tag on exceptions so they route to their component ([#5](https://github.com/vigilly/exceptions-js/issues/5)) ([206dd4f](https://github.com/vigilly/exceptions-js/commit/206dd4fa68a1d7a920bed018a8074cc435782e42))
+
 ## [0.2.0](https://github.com/vigilly/exceptions-js/compare/node-v0.1.0...node-v0.2.0) (2026-07-18)
 
 
