@@ -1,6 +1,6 @@
 {
   "name": "@vigilly/browser",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Vigilly exceptions client for browsers — a branded, Sentry-compatible wrapper around @sentry/browser.",
   "license": "MIT",
   "keywords": [
@@ -38,6 +38,6 @@
     "@opentelemetry/sdk-trace-web": "^2.9.0",
     "@opentelemetry/semantic-conventions": "^1.43.0",
     "@sentry/browser": "^10.0.0",
-    "@vigilly/core": "^0.2.0"
+    "@vigilly/core": "^0.2.1"
   }
 }
